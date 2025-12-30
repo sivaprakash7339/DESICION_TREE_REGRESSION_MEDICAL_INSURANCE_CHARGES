@@ -1,0 +1,8 @@
+requirements:
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Joblib
